@@ -20,8 +20,8 @@ services:
     depends_on:
       - titra_db
   titra_db:
-    # upstream: docker.io/library/mongo:7.0.48
-    image: registry.lazycat.cloud/czyt/library/mongo:477cbcffe01b9db7
+    # upstream: docker.io/library/mongo:7.0.50
+    image: registry.lazycat.cloud/czyt/library/mongo:c8e9e02952c08cd6
     environment:
       - MONGO_DB=titra
     binds:
